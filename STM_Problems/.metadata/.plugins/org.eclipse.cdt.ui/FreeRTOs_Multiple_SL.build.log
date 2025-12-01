@@ -1,0 +1,10 @@
+16:23:49 **** Incremental Build of configuration Debug for project FreeRTOs_Multiple_SL ****
+make -j12 all 
+arm-none-eabi-size   FreeRTOs_Multiple_SL.elf 
+   text	   data	    bss	    dec	    hex	filename
+  35596	   1148	  18548	  55292	   d7fc	FreeRTOs_Multiple_SL.elf
+Finished building: default.size.stdout
+ 
+
+16:23:49 Build Finished. 0 errors, 0 warnings. (took 450ms)
+

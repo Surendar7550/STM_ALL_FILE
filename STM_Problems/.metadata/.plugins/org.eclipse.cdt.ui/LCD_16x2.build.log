@@ -1,0 +1,10 @@
+16:29:21 **** Incremental Build of configuration Debug for project LCD_16x2 ****
+make -j12 all 
+arm-none-eabi-size   LCD_16x2.elf 
+   text	   data	    bss	    dec	    hex	filename
+  12032	    120	   1656	  13808	   35f0	LCD_16x2.elf
+Finished building: default.size.stdout
+ 
+
+16:29:22 Build Finished. 0 errors, 0 warnings. (took 407ms)
+

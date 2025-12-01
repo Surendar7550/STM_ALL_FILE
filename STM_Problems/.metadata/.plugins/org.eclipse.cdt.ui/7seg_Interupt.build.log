@@ -1,0 +1,17 @@
+16:53:11 **** Incremental Build of configuration Debug for project 7seg_Interupt ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/7seg.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Core/Src/7seg.d" -MT"Core/Src/7seg.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/7seg.o"
+arm-none-eabi-gcc -o "7seg_Interupt.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/rathinavel/STM Problems/7seg_Interupt/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="7seg_Interupt.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 7seg_Interupt.elf
+ 
+arm-none-eabi-size   7seg_Interupt.elf 
+arm-none-eabi-objdump -h -S  7seg_Interupt.elf  > "7seg_Interupt.list"
+   text	   data	    bss	    dec	    hex	filename
+  11340	     20	   1716	  13076	   3314	7seg_Interupt.elf
+Finished building: default.size.stdout
+ 
+Finished building: 7seg_Interupt.list
+ 
+
+16:53:11 Build Finished. 0 errors, 0 warnings. (took 667ms)
+

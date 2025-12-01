@@ -1,0 +1,10 @@
+14:12:22 **** Incremental Build of configuration Debug for project UART_RECEIVE ****
+make -j12 all 
+arm-none-eabi-size   UART_RECEIVE.elf 
+   text	   data	    bss	    dec	    hex	filename
+   1388	     12	   1572	   2972	    b9c	UART_RECEIVE.elf
+Finished building: default.size.stdout
+ 
+
+14:12:23 Build Finished. 0 errors, 0 warnings. (took 357ms)
+

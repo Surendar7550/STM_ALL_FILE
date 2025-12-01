@@ -1,0 +1,10 @@
+13:45:37 **** Incremental Build of configuration Debug for project Problem_03_Inturupt ****
+make -j12 all 
+arm-none-eabi-size   Problem_03_Inturupt.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15076	    120	   1728	  16924	   421c	Problem_03_Inturupt.elf
+Finished building: default.size.stdout
+ 
+
+13:45:37 Build Finished. 0 errors, 0 warnings. (took 278ms)
+

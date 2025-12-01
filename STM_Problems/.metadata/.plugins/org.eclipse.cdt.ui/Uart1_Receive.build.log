@@ -1,0 +1,26 @@
+10:48:51 **** Incremental Build of configuration Debug for project Uart1_Receive ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'HAL_UART_RxCpltCallback':
+../Core/Src/main.c:22:2: warning: implicit declaration of function 'printf' [-Wimplicit-function-declaration]
+   22 |  printf("%s\n",Rx_buffer);
+      |  ^~~~~~
+../Core/Src/main.c:22:2: warning: incompatible implicit declaration of built-in function 'printf'
+../Core/Src/main.c:2:1: note: include '<stdio.h>' or provide a declaration of 'printf'
+    1 | #include "stm32f4xx_hal.h"
+  +++ |+#include <stdio.h>
+    2 | 
+arm-none-eabi-gcc -o "Uart1_Receive.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/rathinavel/STM Problems/Uart1_Receive/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Uart1_Receive.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Uart1_Receive.elf
+ 
+arm-none-eabi-size   Uart1_Receive.elf 
+arm-none-eabi-objdump -h -S  Uart1_Receive.elf  > "Uart1_Receive.list"
+   text	   data	    bss	    dec	    hex	filename
+   5468	     20	   1652	   7140	   1be4	Uart1_Receive.elf
+Finished building: default.size.stdout
+ 
+Finished building: Uart1_Receive.list
+ 
+
+10:48:51 Build Finished. 0 errors, 2 warnings. (took 767ms)
+

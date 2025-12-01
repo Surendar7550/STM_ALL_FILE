@@ -1,0 +1,10 @@
+17:39:10 **** Incremental Build of configuration Debug for project FreeRTOs_Task ****
+make -j12 all 
+arm-none-eabi-size   FreeRTOs_Task.elf 
+   text	   data	    bss	    dec	    hex	filename
+  19016	    124	  18132	  37272	   9198	FreeRTOs_Task.elf
+Finished building: default.size.stdout
+ 
+
+17:39:11 Build Finished. 0 errors, 0 warnings. (took 360ms)
+

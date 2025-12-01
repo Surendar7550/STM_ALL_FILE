@@ -1,0 +1,10 @@
+17:34:26 **** Incremental Build of configuration Debug for project relay_2ch ****
+make -j12 all 
+arm-none-eabi-size   relay_2ch.elf 
+   text	   data	    bss	    dec	    hex	filename
+  17708	    120	   1736	  19564	   4c6c	relay_2ch.elf
+Finished building: default.size.stdout
+ 
+
+17:34:27 Build Finished. 0 errors, 0 warnings. (took 447ms)
+

@@ -1,0 +1,10 @@
+17:24:56 **** Incremental Build of configuration Debug for project FreeRTOS_Proj_SL ****
+make -j12 all 
+arm-none-eabi-size   FreeRTOS_Proj_SL.elf 
+   text	   data	    bss	    dec	    hex	filename
+  34828	   1148	  18556	  54532	   d504	FreeRTOS_Proj_SL.elf
+Finished building: default.size.stdout
+ 
+
+17:24:57 Build Finished. 0 errors, 0 warnings. (took 360ms)
+

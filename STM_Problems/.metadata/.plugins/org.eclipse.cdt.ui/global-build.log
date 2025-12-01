@@ -1,0 +1,128 @@
+16:03:21 **** Incremental Build of configuration Debug for project sensor ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:36:13: warning: implicit declaration of function 'printf' [-Wimplicit-function-declaration]
+   36 |             printf("ADC Value: %lu\n", adcValue);
+      |             ^~~~~~
+../Core/Src/main.c:36:13: warning: incompatible implicit declaration of built-in function 'printf'
+../Core/Src/main.c:3:1: note: include '<stdio.h>' or provide a declaration of 'printf'
+    2 | #include "stm32f4xx_hal.h"
+  +++ |+#include <stdio.h>
+    3 | 
+../Core/Src/main.c:44:13: warning: incompatible implicit declaration of built-in function 'printf'
+   44 |             printf("ADC Conversion Timeout\n");
+      |             ^~~~~~
+../Core/Src/main.c:44:13: note: include '<stdio.h>' or provide a declaration of 'printf'
+../Core/Src/main.c: In function 'MX_ADC1_Init':
+../Core/Src/main.c:82:9: warning: implicit declaration of function 'Error_Handler' [-Wimplicit-function-declaration]
+   82 |         Error_Handler();
+      |         ^~~~~~~~~~~~~
+../Core/Src/main.c: At top level:
+../Core/Src/main.c:120:6: warning: conflicting types for 'Error_Handler'
+  120 | void Error_Handler(void) {
+      |      ^~~~~~~~~~~~~
+../Core/Src/main.c:82:9: note: previous implicit declaration of 'Error_Handler' was here
+   82 |         Error_Handler();
+      |         ^~~~~~~~~~~~~
+arm-none-eabi-gcc -o "sensor.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/rathinavel/Downloads/sensor/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="sensor.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: sensor.elf
+ 
+arm-none-eabi-size   sensor.elf 
+arm-none-eabi-objdump -h -S  sensor.elf  > "sensor.list"
+   text	   data	    bss	    dec	    hex	filename
+  10860	    120	   1664	  12644	   3164	sensor.elf
+Finished building: default.size.stdout
+ 
+Finished building: sensor.list
+ 
+16:03:28 **** Incremental Build of configuration Debug for project sensor ****
+make -j12 all 
+arm-none-eabi-size   sensor.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10860	    120	   1664	  12644	   3164	sensor.elf
+Finished building: default.size.stdout
+ 
+16:05:16 **** Incremental Build of configuration Debug for project sensor ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:36:13: warning: implicit declaration of function 'printf' [-Wimplicit-function-declaration]
+   36 |             printf("ADC Value: %lu\n", adcValue);
+      |             ^~~~~~
+../Core/Src/main.c:36:13: warning: incompatible implicit declaration of built-in function 'printf'
+../Core/Src/main.c:3:1: note: include '<stdio.h>' or provide a declaration of 'printf'
+    2 | #include "stm32f4xx_hal.h"
+  +++ |+#include <stdio.h>
+    3 | 
+../Core/Src/main.c:44:13: warning: incompatible implicit declaration of built-in function 'printf'
+   44 |             printf("ADC Conversion Timeout\n");
+      |             ^~~~~~
+../Core/Src/main.c:44:13: note: include '<stdio.h>' or provide a declaration of 'printf'
+../Core/Src/main.c: In function 'MX_ADC1_Init':
+../Core/Src/main.c:82:9: warning: implicit declaration of function 'Error_Handler' [-Wimplicit-function-declaration]
+   82 |         Error_Handler();
+      |         ^~~~~~~~~~~~~
+../Core/Src/main.c: At top level:
+../Core/Src/main.c:120:6: warning: conflicting types for 'Error_Handler'
+  120 | void Error_Handler(void) {
+      |      ^~~~~~~~~~~~~
+../Core/Src/main.c:82:9: note: previous implicit declaration of 'Error_Handler' was here
+   82 |         Error_Handler();
+      |         ^~~~~~~~~~~~~
+arm-none-eabi-gcc -o "sensor.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/rathinavel/Downloads/sensor/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="sensor.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: sensor.elf
+ 
+arm-none-eabi-size   sensor.elf 
+arm-none-eabi-objdump -h -S  sensor.elf  > "sensor.list"
+   text	   data	    bss	    dec	    hex	filename
+  10860	    120	   1664	  12644	   3164	sensor.elf
+Finished building: default.size.stdout
+ 
+Finished building: sensor.list
+ 
+16:06:09 **** Incremental Build of configuration Debug for project sensor ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:36:13: warning: implicit declaration of function 'printf' [-Wimplicit-function-declaration]
+   36 |             printf("ADC Value: %lu\n", adcValue);
+      |             ^~~~~~
+../Core/Src/main.c:36:13: warning: incompatible implicit declaration of built-in function 'printf'
+../Core/Src/main.c:3:1: note: include '<stdio.h>' or provide a declaration of 'printf'
+    2 | #include "stm32f4xx_hal.h"
+  +++ |+#include <stdio.h>
+    3 | 
+../Core/Src/main.c:44:13: warning: incompatible implicit declaration of built-in function 'printf'
+   44 |             printf("ADC Conversion Timeout\n");
+      |             ^~~~~~
+../Core/Src/main.c:44:13: note: include '<stdio.h>' or provide a declaration of 'printf'
+../Core/Src/main.c: In function 'MX_ADC1_Init':
+../Core/Src/main.c:82:9: warning: implicit declaration of function 'Error_Handler' [-Wimplicit-function-declaration]
+   82 |         Error_Handler();
+      |         ^~~~~~~~~~~~~
+../Core/Src/main.c: At top level:
+../Core/Src/main.c:120:6: warning: conflicting types for 'Error_Handler'
+  120 | void Error_Handler(void) {
+      |      ^~~~~~~~~~~~~
+../Core/Src/main.c:82:9: note: previous implicit declaration of 'Error_Handler' was here
+   82 |         Error_Handler();
+      |         ^~~~~~~~~~~~~
+arm-none-eabi-gcc -o "sensor.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/rathinavel/Downloads/sensor/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="sensor.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: sensor.elf
+ 
+arm-none-eabi-size   sensor.elf 
+arm-none-eabi-objdump -h -S  sensor.elf  > "sensor.list"
+   text	   data	    bss	    dec	    hex	filename
+  10860	    120	   1664	  12644	   3164	sensor.elf
+Finished building: default.size.stdout
+ 
+Finished building: sensor.list
+ 
+16:06:17 **** Incremental Build of configuration Debug for project sensor ****
+make -j12 all 
+arm-none-eabi-size   sensor.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10860	    120	   1664	  12644	   3164	sensor.elf
+Finished building: default.size.stdout
+ 

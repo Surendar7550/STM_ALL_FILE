@@ -1,0 +1,10 @@
+16:16:42 **** Incremental Build of configuration Debug for project 3led_3sw ****
+make -j12 all 
+arm-none-eabi-size   3led_3sw.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8740	     20	   1636	  10396	   289c	3led_3sw.elf
+Finished building: default.size.stdout
+ 
+
+16:16:42 Build Finished. 0 errors, 0 warnings. (took 348ms)
+

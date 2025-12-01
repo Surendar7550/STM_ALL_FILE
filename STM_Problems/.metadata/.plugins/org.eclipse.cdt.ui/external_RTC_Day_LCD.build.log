@@ -1,0 +1,10 @@
+15:07:12 **** Incremental Build of configuration Debug for project external_RTC_Day_LCD ****
+make -j12 all 
+arm-none-eabi-size   external_RTC_Day_LCD.elf 
+   text	   data	    bss	    dec	    hex	filename
+  13036	    148	   1764	  14948	   3a64	external_RTC_Day_LCD.elf
+Finished building: default.size.stdout
+ 
+
+15:07:13 Build Finished. 0 errors, 0 warnings. (took 371ms)
+

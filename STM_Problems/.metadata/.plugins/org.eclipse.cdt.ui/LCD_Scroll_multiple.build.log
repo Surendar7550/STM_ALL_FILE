@@ -1,0 +1,10 @@
+17:16:14 **** Incremental Build of configuration Debug for project LCD_Scroll_multiple ****
+make -j12 all 
+arm-none-eabi-size   LCD_Scroll_multiple.elf 
+   text	   data	    bss	    dec	    hex	filename
+   3124	     20	   1572	   4716	   126c	LCD_Scroll_multiple.elf
+Finished building: default.size.stdout
+ 
+
+17:16:15 Build Finished. 0 errors, 0 warnings. (took 363ms)
+

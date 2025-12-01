@@ -1,0 +1,10 @@
+12:53:43 **** Incremental Build of configuration Debug for project External_RTC ****
+make -j12 all 
+arm-none-eabi-size   External_RTC.elf 
+   text	   data	    bss	    dec	    hex	filename
+  17600	    120	   1744	  19464	   4c08	External_RTC.elf
+Finished building: default.size.stdout
+ 
+
+12:53:43 Build Finished. 0 errors, 0 warnings. (took 437ms)
+

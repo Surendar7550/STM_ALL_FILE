@@ -1,0 +1,10 @@
+15:03:58 **** Incremental Build of configuration Debug for project Problem_11 ****
+make -j12 all 
+arm-none-eabi-size   Problem_11.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8684	     20	   1636	  10340	   2864	Problem_11.elf
+Finished building: default.size.stdout
+ 
+
+15:03:58 Build Finished. 0 errors, 0 warnings. (took 364ms)
+

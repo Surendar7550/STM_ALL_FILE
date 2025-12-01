@@ -1,0 +1,10 @@
+14:25:14 **** Incremental Build of configuration Debug for project 7seg_toggle ****
+make -j12 all 
+arm-none-eabi-size   7seg_toggle.elf 
+   text	   data	    bss	    dec	    hex	filename
+   9476	     20	   1636	  11132	   2b7c	7seg_toggle.elf
+Finished building: default.size.stdout
+ 
+
+14:25:15 Build Finished. 0 errors, 0 warnings. (took 451ms)
+

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;FreeRTOs_Multiple_SL/Core/Src/prog.txt&apos; to &apos;prog.c&apos;" description="Rename resource &apos;prog.txt&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Core/Src/prog.txt" name="prog.c" stamp="1724224393762" updateReferences="true"/>
+</session>

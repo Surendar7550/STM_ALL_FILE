@@ -1,0 +1,10 @@
+18:18:20 **** Incremental Build of configuration Debug for project systick_FreeRTOs ****
+make -j12 all 
+arm-none-eabi-size   systick_FreeRTOs.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16344	    124	  18116	  34584	   8718	systick_FreeRTOs.elf
+Finished building: default.size.stdout
+ 
+
+18:18:20 Build Finished. 0 errors, 0 warnings. (took 365ms)
+

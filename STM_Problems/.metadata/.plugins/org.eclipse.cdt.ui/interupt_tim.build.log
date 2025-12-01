@@ -1,0 +1,17 @@
+11:58:49 **** Incremental Build of configuration Debug for project interupt_tim ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "interupt_tim.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/rathinavel/STM Problems/interupt_tim/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="interupt_tim.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: interupt_tim.elf
+ 
+arm-none-eabi-size   interupt_tim.elf 
+arm-none-eabi-objdump -h -S  interupt_tim.elf  > "interupt_tim.list"
+   text	   data	    bss	    dec	    hex	filename
+  10604	     20	   1716	  12340	   3034	interupt_tim.elf
+Finished building: default.size.stdout
+ 
+Finished building: interupt_tim.list
+ 
+
+11:58:49 Build Finished. 0 errors, 0 warnings. (took 602ms)
+

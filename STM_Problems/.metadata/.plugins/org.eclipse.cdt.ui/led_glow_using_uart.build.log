@@ -1,0 +1,10 @@
+09:48:57 **** Incremental Build of configuration Debug for project led_glow_using_uart ****
+make -j12 all 
+arm-none-eabi-size   led_glow_using_uart.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8064	     20	   1660	   9744	   2610	led_glow_using_uart.elf
+Finished building: default.size.stdout
+ 
+
+09:48:58 Build Finished. 0 errors, 0 warnings. (took 348ms)
+

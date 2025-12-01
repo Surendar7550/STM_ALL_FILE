@@ -1,0 +1,10 @@
+17:56:50 **** Incremental Build of configuration Debug for project sensor_inturupt ****
+make -j12 all 
+arm-none-eabi-size   sensor_inturupt.elf 
+   text	   data	    bss	    dec	    hex	filename
+  11816	    120	   1736	  13672	   3568	sensor_inturupt.elf
+Finished building: default.size.stdout
+ 
+
+17:56:51 Build Finished. 0 errors, 0 warnings. (took 352ms)
+

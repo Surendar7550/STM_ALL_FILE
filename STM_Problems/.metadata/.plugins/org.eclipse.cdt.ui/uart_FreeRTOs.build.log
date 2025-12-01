@@ -1,0 +1,10 @@
+15:33:13 **** Incremental Build of configuration Debug for project uart_FreeRTOs ****
+make -j12 all 
+arm-none-eabi-size   uart_FreeRTOs.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16988	    124	  18140	  35252	   89b4	uart_FreeRTOs.elf
+Finished building: default.size.stdout
+ 
+
+15:33:14 Build Finished. 0 errors, 0 warnings. (took 415ms)
+

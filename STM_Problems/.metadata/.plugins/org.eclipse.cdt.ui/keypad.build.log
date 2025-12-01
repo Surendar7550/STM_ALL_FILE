@@ -1,0 +1,10 @@
+20:29:46 **** Incremental Build of configuration Debug for project keypad ****
+make -j12 all 
+arm-none-eabi-size   keypad.elf 
+   text	   data	    bss	    dec	    hex	filename
+   7560	    120	   1592	   9272	   2438	keypad.elf
+Finished building: default.size.stdout
+ 
+
+20:29:46 Build Finished. 0 errors, 0 warnings. (took 405ms)
+

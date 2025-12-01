@@ -1,0 +1,10 @@
+16:08:06 **** Incremental Build of configuration Debug for project Multiple_P1_SL ****
+make -j12 all 
+arm-none-eabi-size   Multiple_P1_SL.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24100	   1144	   2072	  27316	   6ab4	Multiple_P1_SL.elf
+Finished building: default.size.stdout
+ 
+
+16:08:07 Build Finished. 0 errors, 0 warnings. (took 449ms)
+

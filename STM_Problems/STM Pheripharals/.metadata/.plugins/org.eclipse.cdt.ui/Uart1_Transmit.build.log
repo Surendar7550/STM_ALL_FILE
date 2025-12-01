@@ -1,0 +1,10 @@
+15:26:32 **** Incremental Build of configuration Debug for project Uart1_Transmit ****
+make -j12 all 
+arm-none-eabi-size   Uart1_Transmit.elf 
+   text	   data	    bss	    dec	    hex	filename
+   7964	     32	   1640	   9636	   25a4	Uart1_Transmit.elf
+Finished building: default.size.stdout
+ 
+
+15:26:32 Build Finished. 0 errors, 0 warnings. (took 449ms)
+

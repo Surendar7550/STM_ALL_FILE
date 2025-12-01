@@ -1,0 +1,10 @@
+11:51:33 **** Incremental Build of configuration Debug for project Lora_Hex_ASCII ****
+make -j12 all 
+arm-none-eabi-size   Lora_Hex_ASCII.elf 
+   text	   data	    bss	    dec	    hex	filename
+  20172	   1144	   1984	  23300	   5b04	Lora_Hex_ASCII.elf
+Finished building: default.size.stdout
+ 
+
+11:51:34 Build Finished. 0 errors, 0 warnings. (took 356ms)
+

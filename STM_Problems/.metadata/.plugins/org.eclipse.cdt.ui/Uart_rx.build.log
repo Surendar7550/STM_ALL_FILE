@@ -1,0 +1,10 @@
+11:55:59 **** Incremental Build of configuration Debug for project Uart_rx ****
+make -j12 all 
+arm-none-eabi-size   Uart_rx.elf 
+   text	   data	    bss	    dec	    hex	filename
+  11856	     20	   1708	  13584	   3510	Uart_rx.elf
+Finished building: default.size.stdout
+ 
+
+11:55:59 Build Finished. 0 errors, 0 warnings. (took 354ms)
+

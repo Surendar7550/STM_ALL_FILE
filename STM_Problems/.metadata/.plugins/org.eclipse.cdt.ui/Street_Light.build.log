@@ -1,0 +1,10 @@
+11:19:51 **** Incremental Build of configuration Debug for project Street_Light ****
+make -j12 all 
+arm-none-eabi-size   Street_Light.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15116	     32	   1808	  16956	   423c	Street_Light.elf
+Finished building: default.size.stdout
+ 
+
+11:19:52 Build Finished. 0 errors, 0 warnings. (took 366ms)
+

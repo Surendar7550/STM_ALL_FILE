@@ -1,0 +1,10 @@
+12:51:53 **** Incremental Build of configuration Debug for project 7seg_Keypad ****
+make -j12 all 
+arm-none-eabi-size   7seg_Keypad.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14604	    120	   1656	  16380	   3ffc	7seg_Keypad.elf
+Finished building: default.size.stdout
+ 
+
+12:51:53 Build Finished. 0 errors, 0 warnings. (took 350ms)
+

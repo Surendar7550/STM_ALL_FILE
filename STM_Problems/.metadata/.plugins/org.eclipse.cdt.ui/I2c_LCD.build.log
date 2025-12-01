@@ -1,0 +1,10 @@
+19:19:53 **** Incremental Build of configuration Debug for project I2c_LCD ****
+make -j12 all 
+arm-none-eabi-size   I2c_LCD.elf 
+   text	   data	    bss	    dec	    hex	filename
+   9584	     20	   1652	  11256	   2bf8	I2c_LCD.elf
+Finished building: default.size.stdout
+ 
+
+19:19:53 Build Finished. 0 errors, 0 warnings. (took 501ms)
+

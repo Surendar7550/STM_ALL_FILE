@@ -1,0 +1,10 @@
+14:25:38 **** Incremental Build of configuration Debug for project relay ****
+make -j12 all 
+arm-none-eabi-size   relay.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8548	     20	   1636	  10204	   27dc	relay.elf
+Finished building: default.size.stdout
+ 
+
+14:25:39 Build Finished. 0 errors, 0 warnings. (took 351ms)
+
